@@ -1,6 +1,8 @@
 #### Diseño de la solución
 * [Diseño Arquitectónico](Diseño_Arquitectónico)
 * [Modelo de Persistencia](Modelo_de_Persistencia)
+* [Flujo de Trabajo](Flujo_de_trabajo)
+
 
 -----------
 #### Características de la solución
