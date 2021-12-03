@@ -11,6 +11,6 @@ Se presentan 3 diagramas Despliegue, componentes y clases para identificar clara
 |* **Diagrama de componentes**: Los componentes funcionales son 2: El Api que dispone las 2 operaciones requeridas y el componente que gestiona la conexión con la base de datos dispuesta en el RDS.    |
 |![Component](https://user-images.githubusercontent.com/78054065/144525664-526e77d8-6f9c-4096-a951-9e90b0935b71.jpg)    |
 |* **Diagrama de clases**: El diagrama implementa el patrón MVC, se identifican el modelo referente a la entidad de ADN para almacenar la información. En la vista se disponen los End-Point de los servicios expuestos, y en los controladores las acciones de lógica requerida     |
-|![Component](https://user-images.githubusercontent.com/78054065/144525664-526e77d8-6f9c-4096-a951-9e90b0935b71.jpg)    |
+|![Class](https://user-images.githubusercontent.com/78054065/144536132-f229be31-2b00-41ee-86ec-919fc5540675.jpg)    |
 
 
