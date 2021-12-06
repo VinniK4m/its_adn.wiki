@@ -1,6 +1,6 @@
 ## Evidencia de pruebas
 
-Para verificar el funcionamiento del API se utiliza la extensión de chrome Talent.
+Para verificar el funcionamiento del API se utiliza la extensión de chrome Talent. Las pruebas exitosas arrojaron los resultados deseados según las características solicitadas.
 
 |Descripción de la Prueba| Resultado|
 |------|-----|
