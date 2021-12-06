@@ -2,7 +2,7 @@
 
 Para verificar el funcionamiento del API se utiliza la extensión de chrome Talent.
 
-|Prueba 1| Resultado|
+|Descripción de la Prueba| Resultado|
 |------|-----|
 |Listar los registros DNA: Se listan todos los registros ingresados válidos de mutantes y humanos|![listado](https://user-images.githubusercontent.com/78054065/144919389-2d945a27-8921-4fcb-aae6-cf8e24ac7aef.PNG)|
 |Encuentra Mutante: Reconoce un mutante a partir de la cadena de DNA|![esmitante](https://user-images.githubusercontent.com/78054065/144919391-e8972c7d-3227-4a21-b5bf-f4e64b3c9a36.PNG)|
