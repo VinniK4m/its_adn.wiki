@@ -1,6 +1,6 @@
 #### Descripción general
 
-La solución es un API-Rest que dispone el servicio que determinan a partir de una cadena denominada "dna" si se es Mutante ó Humanos, al cumplir ciertas reglas. 
+La solución es un API-Rest que dispone el servicio para catalogar a partir de una cadena denominada "dna" si se es Mutante ó Humanos, al cumplir ciertas reglas. 
 
 La cadena de ADN tiene la siguiente estructura: 
 { “dna”:["ATGCGA","CAGTGC","TTATGT","AGAAGG","CCCCTA","TCACTG"] }
