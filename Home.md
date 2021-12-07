@@ -1,6 +1,9 @@
 #### Descripción general
 
 La solución es un API-Rest que determinar Mutantes y Humanos a partir de su cadena ADN. 
+La cadena de ADN tiene la siguiente estructura: 
+{ “dna”:["ATGCGA","CAGTGC","TTATGT","AGAAGG","CCCCTA","TCACTG"] }
+
 
 
 #### Características técnicas
